@@ -9,6 +9,7 @@ ZeroFloat trains transformer language models from scratch with **integer arithme
   - an integer residual accumulator that moves a weight by whole int8 steps when it crosses a threshold.
 - RMSNorm uses an integer square root. Attention uses an integer base-2 softmax. Backpropagation goes through both with exact integer Jacobians.
 
+**Website:** [zerofloat.org](https://zerofloat.org)  
 **Paper:** [paper/zerofloat.pdf](paper/zerofloat.pdf), Zenodo DOI [10.5281/zenodo.23450385](https://doi.org/10.5281/zenodo.23450385)
 **Author:** Muhammed Ökmen ([ORCID 0009-0002-9709-966X](https://orcid.org/0009-0002-9709-966X))
 
